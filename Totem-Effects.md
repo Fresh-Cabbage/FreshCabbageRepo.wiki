@@ -4,7 +4,7 @@ The following totem effects are under consideration:
 
 Electrically charges a region of space. Any object that responds to electricity will be switched to the on state while inside. Things that this can affect:
 
-- Moving elevator blocks which exhibit motion while charged
+- Floating metal blocks which exhibit motion while charged
 - Switches which activate or deactivate a platform while charged
 - Laser or projectile sources which activate or deactivate while charged
 - ???
